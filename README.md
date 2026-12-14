@@ -92,6 +92,14 @@ Edit `public/data/projects.json` and add your project:
 }
 ```
 
+### Rebuilding the CSS
+
+The site uses a prebuilt Tailwind stylesheet at `public/css/tailwind.css` (no CDN script). After adding Tailwind classes that are not used anywhere yet, rebuild it inside a container:
+
+```bash
+docker run --rm -v "$PWD":/app -w /app node:20-alpine sh -c "npm install && npm run build:css"
+```
+
 ### Customizing Colors
 
 The site uses a purple gradient theme. To change colors, edit the Tailwind classes in the HTML files:

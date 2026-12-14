@@ -1,0 +1,17 @@
+# Keep the image small and free of repo history and notes
+.git
+.gitignore
+node_modules
+npm-debug.log*
+*.log
+.env
+.env.*
+Portfolio of Sites.md
+README.md
+start.sh
+start.bat
+docker-compose.yml
+Dockerfile
+.dockerignore
+tailwind.config.js
+src

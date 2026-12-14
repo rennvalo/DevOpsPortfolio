@@ -142,7 +142,7 @@
       "category": "AI Application",
       "technologies": ["FastAPI", "Python", "LangChain", "Ollama", "Llama 3.2", "SQLAlchemy", "Docker"],
       "image": "/images/ouragents.svg",
-      "liveUrl": "https://our-agents.com",
+      "liveUrl": "https://www.ouragentsai.com/",
       "shortDescription": "Automated customer service system using local LLM for intelligent email classification and response generation.",
       "highlights": [
         "Local LLM deployment with Llama 3.2 for data privacy",
@@ -208,7 +208,7 @@
         "React Query for optimized state management"
       ],
       "challenges": "Creating flexible LLM provider abstraction while maintaining consistent output quality across different models and managing API costs.",
-      "outcome": "Production financial intelligence platform with 99.9% uptime through intelligent LLM fallback mechanisms.",
+      "outcome": "Production financial intelligence platform that stays available when a model provider fails, through intelligent LLM fallback mechanisms.",
       "keyFeatures": [
         "Real-time market intelligence aggregation",
         "AI-powered content filtering and classification",
@@ -236,7 +236,7 @@
         "Multiple spread types (Single, Three-Card, Celtic Cross)"
       ],
       "challenges": "Creating an atmospheric, meditative experience while integrating real-time AI capabilities and maintaining cross-browser compatibility.",
-      "outcome": "Production-ready mystical platform with 99.9% uptime through intelligent API key rotation and graceful degradation.",
+      "outcome": "Production-ready mystical platform that keeps working through provider limits and outages, thanks to intelligent API key rotation and graceful degradation.",
       "keyFeatures": [
         "78-card comprehensive tarot database",
         "AI-enhanced natural language interpretations",
@@ -272,6 +272,47 @@
         "Professional game deployment to App Store"
       ],
       "role": "VP of Technology & Collaborator"
+    },
+    {
+      "id": "seedboxsocial",
+      "slug": "seedboxsocial",
+      "title": "SeedBoxSocial",
+      "subtitle": "Peer-to-Peer Home Video Club with a Retro Public-Access Look",
+      "year": "2026",
+      "category": "Web Application",
+      "technologies": [
+        "React",
+        "WebRTC",
+        "WebTorrent",
+        "Node.js",
+        "Express",
+        "SQLite",
+        "Vite",
+        "Tailwind CSS",
+        "Caddy",
+        "Cloudflare Tunnel",
+        "Docker"
+      ],
+      "image": "/images/seedboxsocial.jpg",
+      "liveUrl": "https://seedbox.altpals.com",
+      "shortDescription": "A late-night public-access channel for your home videos. Pick a video, send the link, and it streams browser to browser over WebRTC, with every viewer helping pass it along. No accounts, and any video format is converted on your own device before sharing.",
+      "highlights": [
+        "Browser-to-browser video streaming over WebRTC, so popular videos get faster as more people tune in",
+        "On-device conversion of iPhone .mov, HEVC, WebM and more to MP4, with automatic step-down for phones that can't convert at full size",
+        "Three-tier delivery: direct P2P, an encrypted TURN relay on port 443 for strict firewalls, and an always-on HTTPS mirror",
+        "Station Shelf: optional server copies, verified piece by piece, that keep videos playing after the sharer closes the tab",
+        "Full Docker Compose stack (app, API, signaling and Cloudflare Tunnel) with containerized Playwright end-to-end tests"
+      ],
+      "challenges": "Keeping playback reliable when the 'server' is whoever has the tab open. That meant a delivery waterfall from direct peers to a TLS relay to HTTPS mirrors, live route badges read from WebRTC stats, and automatic re-sharing from browser storage when a sharer returns.",
+      "outcome": "A working, self-hosted video club where viewers carry the video and the server adds only capped, verified backup copies, deployed behind a Cloudflare Tunnel with no inbound ports opened.",
+      "keyFeatures": [
+        "CRT-styled player with scanlines, tracking control and a power-on splash",
+        "Dead Air color-bar card that pings the sharer when nobody is online",
+        "Share Ratio badges from Signal Vampire to Public Access Legend",
+        "Videos come back online by themselves when the sharer reopens the site",
+        "Network self-test page for STUN, TURN and WebSocket reachability",
+        "Demo / Simulated Signal mode for exploring without real peers"
+      ]
     }
   ]
 }

@@ -1,24 +1,32 @@
 # Project Images
 
-Place your project images in this folder and reference them in `public/data/projects.json` as:
+Place project images in this folder and reference them in `public/data/projects.json` as:
 
 ```json
 "image": "/images/your-image-name.jpg"
 ```
 
-## Current Images Needed
+## Current Images
 
-1. `altpals.jpg` - Social matching/dating platform
-2. `binaturalbeats.jpg` - Author website/book
-3. `treetender.jpg` - Tree growth game
-4. `ouragents.jpg` - Email automation system
-5. `overcomerpoolcue.jpg` - Pool cue e-commerce
-6. `smallcapsignal.jpg` - Financial platform
-7. `vistarot.jpg` - Tarot reading platform
+| Project | File |
+|---|---|
+| CryptoSim | `cryptosim.svg` |
+| AltPals | `altpals.jpg` |
+| HouseHunter | `househunter.jpg` |
+| BiNaturalBeats | `binaturalbeats.jpg` |
+| TreeTender | `treetender.jpg` |
+| OurAgents | `ouragents.svg` |
+| Overcomer Pool Cues | `overcomerpoolcue.jpg` |
+| SmallCapSignal | `smallcapsignal.svg` |
+| VisTarot | `vistarot.jpg` |
+| Fuzeline | `fuzeline.jpg` |
+| SeedBoxSocial | `seedboxsocial.jpg` |
+
+The page background is `background.jpg`. The extra `.svg` files for AltPals, BiNaturalBeats, Overcomer Pool Cues, TreeTender and VisTarot are not currently used.
 
 ## Recommended Specifications
 
-- Format: JPG or PNG
-- Dimensions: 800x500 pixels (or similar 16:10 ratio)
-- File size: Under 500KB for fast loading
+- Format: JPG, PNG or SVG
+- Dimensions: about 1280x800 pixels (16:10)
+- File size: under 500KB for fast loading
 - Quality: 80-90% compression

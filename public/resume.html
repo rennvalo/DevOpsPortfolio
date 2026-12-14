@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Resume - Renn Valo</title>
     <meta name="description" content="Resume of Renn Valo - Full-Stack Developer & AI Solutions Architect">
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/css/tailwind.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
     <style>
         body {
@@ -245,6 +245,35 @@
         <section class="mb-8">
             <h2 class="text-2xl font-display font-bold text-gray-900 mb-4 border-b-2 border-purple-600 pb-2">Entrepreneurial Ventures & Key Projects</h2>
             
+            <!-- SeedBoxSocial -->
+            <div class="mb-6">
+                <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-lg font-semibold text-gray-900">SeedBoxSocial - Peer-to-Peer Home Video Club</h3>
+                    <span class="text-gray-600 text-sm">2026</span>
+                </div>
+                <p class="text-sm text-purple-600 mb-2">React • WebRTC • WebTorrent • Node.js • Express • SQLite • Docker</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 text-sm">
+                    <li>Built a browser-to-browser video sharing site where viewers help stream each video over WebRTC</li>
+                    <li>Implemented on-device conversion of iPhone .mov, HEVC and WebM to MP4, so nothing has to be uploaded</li>
+                    <li>Designed a three-tier delivery fallback: direct P2P, TLS TURN relay on port 443, and HTTPS mirrors</li>
+                    <li>Deployed the full stack with Docker Compose behind a Cloudflare Tunnel with no inbound ports opened</li>
+                </ul>
+            </div>
+
+            <!-- CryptoSim -->
+            <div class="mb-6">
+                <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-lg font-semibold text-gray-900">CryptoSim - RennCoin Mining Simulation</h3>
+                    <span class="text-gray-600 text-sm">2026</span>
+                </div>
+                <p class="text-sm text-purple-600 mb-2">Python • Docker • SHA-256 • ECDSA (secp256k1) • SSE • JavaScript</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 text-sm">
+                    <li>Built an educational Bitcoin-style blockchain where up to 10 Docker miners race to solve Proof-of-Work puzzles</li>
+                    <li>Implemented ECDSA wallets, a mempool, fork detection, 2-confirmation finality and peer block validation</li>
+                    <li>Streamed the live chain and leaderboard to a browser dashboard over Server-Sent Events</li>
+                </ul>
+            </div>
+
             <!-- AltPals -->
             <div class="mb-6">
                 <div class="flex justify-between items-start mb-2">
@@ -260,6 +289,19 @@
                 </ul>
             </div>
 
+            <!-- HouseHunter -->
+            <div class="mb-6">
+                <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-lg font-semibold text-gray-900">HouseHunter - Smart Home Decision Tool</h3>
+                    <span class="text-gray-600 text-sm">2025</span>
+                </div>
+                <p class="text-sm text-purple-600 mb-2">JavaScript • Tailwind CSS • HTML5 • Docker</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 text-sm">
+                    <li>Built a property scoring engine that weighs features from lot size to HOA impact to compare homes objectively</li>
+                    <li>Added address auto-fill for fast property entry and side-by-side ranking of candidate homes</li>
+                </ul>
+            </div>
+
             <!-- SmallCapSignal -->
             <div class="mb-6">
                 <div class="flex justify-between items-start mb-2">
@@ -269,7 +311,7 @@
                 <p class="text-sm text-purple-600 mb-2">React • TypeScript • FastAPI • OpenAI • Google Gemini • Docker</p>
                 <ul class="list-disc list-inside text-gray-700 space-y-1 text-sm">
                     <li>Developed intelligent market analysis platform with multi-provider LLM support and automated content generation</li>
-                    <li>Created flexible LLM provider abstraction maintaining 99.9% uptime through intelligent fallback mechanisms</li>
+                    <li>Created flexible LLM provider abstraction that stays available through provider outages via intelligent fallback mechanisms</li>
                     <li>Implemented automated RSS feed monitoring, earnings transcript analysis, and multi-channel distribution</li>
                     <li>Built comprehensive subscriber management system with newsletter automation</li>
                 </ul>
@@ -316,7 +358,7 @@
                     <li>Created sophisticated tarot application with multi-provider LLM architecture and 3-key rotation</li>
                     <li>Engineered a self-hosted AI blogging agent that autonomously generates and publishes SEO-optimized content to drive organic growth.</li>
                     <li>Designed atmospheric UI with advanced animations using p5.js and Anime.js following Wabi-Sabi philosophy</li>
-                    <li>Achieved 99.9% uptime through intelligent API key rotation and graceful degradation</li>
+                    <li>Kept the service available through provider limits and outages with API key rotation and graceful degradation</li>
                     <li>Implemented SEO optimization with Schema.org markup and reading history with data visualizations</li>
                 </ul>
             </div>
@@ -399,7 +441,7 @@
     <!-- Footer -->
     <footer class="bg-gray-900 text-gray-300 py-8 no-print">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <p class="text-sm">© 2025 Renn Valo. All rights reserved.</p>
+            <p class="text-sm">© 2026 Renn Valo. All rights reserved.</p>
         </div>
     </footer>
 </body>
