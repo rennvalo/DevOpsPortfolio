@@ -34,34 +34,6 @@
       ]
     },
     {
-      "id": "altpals",
-      "slug": "altpals",
-      "title": "AltPals - Social Matching Platform",
-      "subtitle": "Full-Stack Real-Time Match & Chat Application",
-      "year": "2025",
-      "category": "Web Application",
-      "technologies": ["FastAPI", "Python", "MySQL", "Redis", "WebSockets", "Docker", "Tailwind CSS", "JavaScript"],
-      "image": "/images/altpals.jpg",
-      "liveUrl": "https://altpals.com",
-      "shortDescription": "Tinder-like dating web application with real-time messaging, AI-powered bot conversations, and smart matching algorithms.",
-      "highlights": [
-        "Real-time WebSocket messaging with Redis pub/sub",
-        "AI-powered bot conversations using Google Gemini",
-        "Async-first architecture handling thousands of concurrent users",
-        "Smart distance-based filtering using Haversine formula",
-        "Complete authentication system with JWT and bcrypt"
-      ],
-      "challenges": "Implementing real-time messaging across multiple server workers required Redis pub/sub architecture. Balancing AI API costs with quality led to smart provider rotation system.",
-      "outcome": "Production-ready dating platform with sub-second response times and 50%+ cost savings through intelligent LLM provider rotation.",
-      "keyFeatures": [
-        "Swipe-based discovery (Hot/Not)",
-        "Real-time chat with photo attachments",
-        "100 AI-powered bot profiles with unique personalities",
-        "Geographic filtering with distance calculations",
-        "Second Look feature to review rejected profiles"
-      ]
-    },
-    {
       "id": "househunter",
       "slug": "househunter",
       "title": "HouseHunter — Smart Home Decision Tool",
@@ -312,6 +284,34 @@
         "Videos come back online by themselves when the sharer reopens the site",
         "Network self-test page for STUN, TURN and WebSocket reachability",
         "Demo / Simulated Signal mode for exploring without real peers"
+      ]
+    },
+    {
+      "id": "altpals",
+      "slug": "altpals",
+      "title": "AltPals - Social Matching Platform",
+      "subtitle": "Full-Stack Real-Time Match & Chat Application",
+      "year": "2025",
+      "category": "Web Application",
+      "technologies": ["FastAPI", "Python", "MySQL", "Redis", "WebSockets", "Docker", "Tailwind CSS", "JavaScript"],
+      "image": "/images/altpals.jpg",
+      "liveUrl": "https://altpals.com",
+      "shortDescription": "Tinder-like dating web application with real-time messaging, AI-powered bot conversations, and smart matching algorithms.",
+      "highlights": [
+        "Real-time WebSocket messaging with Redis pub/sub",
+        "AI-powered bot conversations using Google Gemini",
+        "Async-first architecture handling thousands of concurrent users",
+        "Smart distance-based filtering using Haversine formula",
+        "Complete authentication system with JWT and bcrypt"
+      ],
+      "challenges": "Implementing real-time messaging across multiple server workers required Redis pub/sub architecture. Balancing AI API costs with quality led to smart provider rotation system.",
+      "outcome": "Production-ready dating platform with sub-second response times and 50%+ cost savings through intelligent LLM provider rotation.",
+      "keyFeatures": [
+        "Swipe-based discovery (Hot/Not)",
+        "Real-time chat with photo attachments",
+        "100 AI-powered bot profiles with unique personalities",
+        "Geographic filtering with distance calculations",
+        "Second Look feature to review rejected profiles"
       ]
     }
   ]
